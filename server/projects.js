@@ -42,7 +42,12 @@ export function buildProjects(repos) {
 
 export async function fetchGithubProjects(user = 'MoustafaGaber') {
   const res = await fetch(`https://api.github.com/users/${user}/repos?per_page=100&sort=pushed`, {
-    headers: { Accept: 'application/vnd.github+json', 'User-Agent': 'moustafa-portfolio' },
+    headers: {
+      Accept: 'application/vnd.github+json',
+      'User-Agent': 'moustafa-portfolio',
+      // Optional. Unauthenticated GitHub calls allow 60 per hour per IP, which shared hosts can hit.
+      ...(process.env.GITHUB_TOKEN ? { Authorization: `Bearer ${process.env.GITHUB_TOKEN}` } : {}),
+    },
     signal: AbortSignal.timeout(8000),
   })
   if (!res.ok) throw new Error(`GitHub responded ${res.status}`)
