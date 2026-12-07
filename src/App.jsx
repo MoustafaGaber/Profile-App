@@ -125,8 +125,10 @@ export default function App() {
       <footer id="contact" className="border-t border-line pb-16 pt-14">
         <div className={wrap}>
           <h2 className={h2}>Contact</h2>
-          <p className="mb-2.5 max-w-[560px]">The best way to reach me is through GitHub. My code is there, and my videos are on YouTube.</p>
+          <p className="mb-2.5 max-w-[560px]">The best way to reach me is by email. My code is on GitHub and my videos are on YouTube.</p>
           <ul className="mt-4 flex flex-wrap gap-x-6 gap-y-2">
+            <li><a href="mailto:safi_hp@yahoo.com">safi_hp@yahoo.com</a></li>
+            <li><a href="https://www.linkedin.com/in/moustafagaber">linkedin.com/in/moustafagaber</a></li>
             <li><a href={GITHUB}>github.com/MoustafaGaber</a></li>
             <li><a href={YOUTUBE}>YouTube channel</a></li>
           </ul>
