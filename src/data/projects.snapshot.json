@@ -1,0 +1,66 @@
+[
+  {
+    "repo": "qureo-student-report-web",
+    "title": "QUREO Student Report",
+    "summary": "A React and Express web app for checking student progress in QUREO classes, with Google sign-in through Firebase.",
+    "language": "JavaScript",
+    "stars": 0,
+    "url": "https://github.com/MoustafaGaber/qureo-student-report-web"
+  },
+  {
+    "repo": "mern-note-app",
+    "title": "MERN Note App",
+    "summary": "A notes app on the MERN stack: Express and Mongoose backend, JWT authentication, React frontend.",
+    "language": "JavaScript",
+    "stars": 0,
+    "url": "https://github.com/MoustafaGaber/mern-note-app"
+  },
+  {
+    "repo": "mern-blog",
+    "title": "MERN Blog",
+    "summary": "A full stack blog built with Node.js, Express, MongoDB and React.",
+    "language": "JavaScript",
+    "stars": 0,
+    "url": "https://github.com/MoustafaGaber/mern-blog"
+  },
+  {
+    "repo": "Full-Stack-MERN-Product-CRUD-operation-",
+    "title": "MERN Product CRUD",
+    "summary": "Product CRUD app: React and Tailwind CSS frontend, Node.js, Express and MongoDB backend.",
+    "language": "JavaScript",
+    "stars": 0,
+    "url": "https://github.com/MoustafaGaber/Full-Stack-MERN-Product-CRUD-operation-"
+  },
+  {
+    "repo": "mren-user-system",
+    "title": "User System",
+    "summary": "A user system with a JavaScript backend and a React frontend.",
+    "language": "JavaScript",
+    "stars": 0,
+    "url": "https://github.com/MoustafaGaber/mren-user-system"
+  },
+  {
+    "repo": "CRUD-React-Django",
+    "title": "React and Django CRUD",
+    "summary": "A CRUD app with a React frontend and a Django backend.",
+    "language": "JavaScript",
+    "stars": 0,
+    "url": "https://github.com/MoustafaGaber/CRUD-React-Django"
+  },
+  {
+    "repo": "react-task-manager",
+    "title": "React Task Manager",
+    "summary": "A task manager built with React and Vite, using Axios for API calls.",
+    "language": "JavaScript",
+    "stars": 0,
+    "url": "https://github.com/MoustafaGaber/react-task-manager"
+  },
+  {
+    "repo": "crud-php-using-modal",
+    "title": "PHP CRUD with Modal",
+    "summary": "A PHP CRUD app where records are added and edited in a modal.",
+    "language": "PHP",
+    "stars": 1,
+    "url": "https://github.com/MoustafaGaber/crud-php-using-modal"
+  }
+]
