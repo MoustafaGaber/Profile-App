@@ -33,9 +33,9 @@ function Icon({ name }) {
 
 const contacts = [
   { name: 'mail', href: 'mailto:safi_hp@yahoo.com', label: 'Email safi_hp@yahoo.com' },
-  { name: 'linkedin', href: 'https://www.linkedin.com/in/moustafagaber', label: 'LinkedIn profile' },
-  { name: 'github', href: GITHUB, label: 'GitHub profile' },
-  { name: 'youtube', href: YOUTUBE, label: 'YouTube channel' },
+  { name: 'linkedin', href: 'https://www.linkedin.com/in/moustafagaber', label: 'LinkedIn profile', external: true },
+  { name: 'github', href: GITHUB, label: 'GitHub profile', external: true },
+  { name: 'youtube', href: YOUTUBE, label: 'YouTube channel', external: true },
 ]
 
 const wrap = 'mx-auto max-w-[960px] px-5 sm:px-6'
@@ -63,7 +63,7 @@ function ProjectCard({ p }) {
       <div className="flex flex-wrap items-center justify-between gap-3 text-sm">
         <span className="text-mute"><span className="mr-[7px] inline-block h-[9px] w-[9px] rounded-full bg-accent" />{p.language}</span>
         {p.stars > 0 && <span>{'\u2605'} {p.stars}</span>}
-        <a href={p.url}>View on GitHub</a>
+        <a href={p.url} target="_blank" rel="noopener noreferrer">View on GitHub</a>
       </div>
     </article>
   )
@@ -96,8 +96,8 @@ export default function App() {
               <h1 className="mb-5 text-[clamp(40px,8vw,72px)] font-bold leading-[1.05] tracking-tight">Moustafa Gaber</h1>
               <p className="mb-8 max-w-[620px] text-[clamp(19px,3vw,24px)] text-mute">I build web apps with Node, React and MongoDB, and I teach secondary students to build their own.</p>
               <div className="flex flex-wrap gap-3">
-                <a href={GITHUB} className="rounded-md border border-accent bg-accent px-[22px] py-3 font-semibold !text-white no-underline hover:opacity-90">GitHub</a>
-                <a href={YOUTUBE} className="rounded-md border border-accent px-[22px] py-3 font-semibold text-accent no-underline hover:opacity-90">YouTube</a>
+                <a href={GITHUB} target="_blank" rel="noopener noreferrer" className="rounded-md border border-accent bg-accent px-[22px] py-3 font-semibold !text-white no-underline hover:opacity-90">GitHub</a>
+                <a href={YOUTUBE} target="_blank" rel="noopener noreferrer" className="rounded-md border border-accent px-[22px] py-3 font-semibold text-accent no-underline hover:opacity-90">YouTube</a>
               </div>
             </div>
           </div>
@@ -141,7 +141,7 @@ export default function App() {
           <div className="grid grid-cols-1 gap-5 min-[640px]:grid-cols-2">
             {projects.map((p) => <ProjectCard key={p.repo} p={p} />)}
           </div>
-          <p className="mt-7"><a href={`${GITHUB}?tab=repositories`}>See all repositories on GitHub</a></p>
+          <p className="mt-7"><a href={`${GITHUB}?tab=repositories`} target="_blank" rel="noopener noreferrer">See all repositories on GitHub</a></p>
         </Section>
       </main>
 
@@ -151,7 +151,13 @@ export default function App() {
           <ul className="flex flex-wrap items-center gap-3">
             {contacts.map((c) => (
               <li key={c.name}>
-                <a href={c.href} aria-label={c.label} title={c.label} className={iconLink}>
+                <a
+                  href={c.href}
+                  aria-label={c.label}
+                  title={c.label}
+                  className={iconLink}
+                  {...(c.external ? { target: '_blank', rel: 'noopener noreferrer' } : {})}
+                >
                   <Icon name={c.name} />
                 </a>
               </li>
